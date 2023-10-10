@@ -10,13 +10,13 @@ There are two layers of distribution in the value cache system. Both layers of d
 
 Internally, the ``CCached<T>`` will create a ``CCachePage`` as a child object of its owner. If an object owns multiple ``CCached<T>`` objects, then they will all share the same ``CCachePage``, which acts as the unified point of access for that owning object. The multitude of ``CCachePage`` instances in the process communicate with the ``CValueCache`` through signals and slots. The signal ``CValueCache::valuesChanged`` is connected to the slot ``CCachePage::changeValuesFromCache``, and the signal ``CCachePage::valuesWantToCache`` is connected to the slot ``CValueCache::changeValues``. The connection mode is ``Qt::AutoConnection``, so the signals will be queued in the event loops of the appropriate threads. Signals are always queued in the same order in every thread, so all the ``CCachePage`` instances will observe value changes occurring in the same order, and this will guarantee that they maintain consistency with each other.
 
-{{ :cacheseq.png?400 |}}
+![cacheseq](https://github.com/swift-project/pilotclient/assets/1716810/b316e275-161c-4bb5-8710-4868c9aa4d3c)
 
 ### Inter-process distribution
 
 The structure of connections between ``CValueCache`` instances distributed in different processes is essentially the same as the structure of connections between ``CValuePage`` instances in different threads within the same process, but at a larger scale. One process acts as central router, and again, the fact that signals are always received in the same order they were emitted ensures that all processes see a consistent state. This reusable design pattern is explored in more detail at [Relay event pattern](./Architecture:-Relay-Event-Pattern):
 
-{{ :cache.png?400 |}}
+![cache](https://github.com/swift-project/pilotclient/assets/1716810/fad2b7f0-8458-4ce5-830a-9b01291015cc)
 
 ## Specific caches
 
