@@ -21,15 +21,15 @@ Although documentation says the indicated altitude is send as pressure altitude,
 
 QNG: Hg 29,92 (1013,20mbar)
 
-{{ :pressure_alt_qnh_changed_1.png?400 |}}
+<img src="https://github.com/swift-project/pilotclient/assets/1716810/ae696535-bec7-49c4-95de-37a9d23dffcf" width=50%/>
 
-{{ :pressure_alt_qnh_changed_2.png?400 |}}
+<img src="https://github.com/swift-project/pilotclient/assets/1716810/c8f246d3-4dc6-441e-935a-a6d679c5e27a" width=50%/>
 
-{{ :p3dfailures.png?400 |}}
+<img src="https://github.com/swift-project/pilotclient/assets/1716810/8994fab9-1643-4573-a0b3-2186a495377f" width=50%/>
 
 Changing weather to thunderstorms, Hg 29,21 (989,2mbar) Pressure altitude changes from 320 to 1026ft
 
-{{ :altitude.png?400 |}}
+<img src="https://github.com/swift-project/pilotclient/assets/1716810/58f7ddc2-7b1a-415d-ad24-13e7832c1bac" width=50%/>
 
 ### FSUIPC
 
