@@ -41,7 +41,7 @@ jom
 
 Qt Creator should detect your installation of LLVM. If it does not, you can manually add it under the "Compilers" tab. Then create a new kit by cloning one of the existing "Qt Desktop MSVC2017" kits. Adjust the kit by selecting the appropriate Clang compiler from the drop-down list, and entering the Qt mkspec win32-clang-msvc. Finally, add the kit to your swift project in the Projects page, make it the active kit, and start a build.
 
-{{ :qtc6.png?400 |}}
+![qtc6](https://github.com/swift-project/pilotclient/assets/1716810/04850b82-5411-4570-8a7a-a2c40673e26c)
 
 ## Clang and MinGW
 
