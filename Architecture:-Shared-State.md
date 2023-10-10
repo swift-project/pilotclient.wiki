@@ -33,4 +33,5 @@ The middle layer is also completely decoupled from the payloads carried by the e
 
 ## Endpoints Diagram
 
-{{ :sharedstate.png?400 |}}
+![sharedstate](https://github.com/swift-project/pilotclient/assets/1716810/154573b8-6752-4945-b471-cb06c942233a)
+
