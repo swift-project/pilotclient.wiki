@@ -19,7 +19,7 @@ First of all a hotkey receiver object is an object which exposes one or more of 
 
 Sources and receivers of a hotkey action are not coupled. A receiver does not know which source triggered the hotkey action. The same is applicable the other way round. A source does not know, which hotkey function it might trigger - if any. The mapping logic is done in ``CInputManager``. It is the central node wiring source and receiver together.
 
-{{::input_manager.png?400|}}
+![input_manager](https://github.com/swift-project/pilotclient/assets/1716810/56e304d0-dde6-4f95-87b1-a1c342967211)
 
 Hotkey receiver objects bind a method to a hotkey action. The hotkey action is a string with a hierarchical syntax, e.g. ``/Test/Message``. ``Test`` stands for an arbitrary group into which ``Message`` belongs. This syntax can be used to logically group hotkeys together. No ``Hotkey Source`` is involved at this stage (no keyboard keys, no joystick etc). To the object itself it is transparent which ``Hotkey Source`` the call had issued.
 
@@ -29,7 +29,7 @@ Usage example:
 
 ### Interface CInputManager vs. Hotkey Source (Device)
 
-{{:input_keyboard_joystick.png?400|}}
+![input_keyboard_joystick](https://github.com/swift-project/pilotclient/assets/1716810/d73d03f8-f126-4a99-a037-e5723af5b744)
 
 ``CInputManager`` will feed all configured keys/buttons to the corresponding device interface. Registered ``CKeyboardKeys`` will be registered in ``IKeyboard``, joystick buttons will be registered in ``IJoystick``. ``IKeyboard`` and ``IJoystick`` will signal back if one of the registered keys/buttons have been pressed. No actions are involved at this stage. ``CInputManager`` knows, which ``Hotkey Receiver Objects`` are registered and will call their functions.
 
@@ -41,7 +41,7 @@ Advantages:
 
 Hotkey actions do not have to be limited to local execution. If forwarding is enabled, all triggered actions will be forwarded to a remote process running on any machine. This allows for example to configure a push to talk hotkey on one machine, even though core is running in a different process.
 
-{{::input_manager_events.png?400|}}
+![input_manager_events](https://github.com/swift-project/pilotclient/assets/1716810/f8ffee90-9c61-4c16-80b9-d99fe8be8224)
 
 Advantages:
 
