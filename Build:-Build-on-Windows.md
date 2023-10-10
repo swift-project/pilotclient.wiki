@@ -24,7 +24,7 @@ Actually you should be able to directly open the cloned repo as project in QtC. 
 
 * After that you should be able to start your *swift* applications. Maybe you have to start QtC after the very first compilation to see that context menu.
 
-{{ :qtc5.png?400 |}}
+<img src="https://github.com/swift-project/pilotclient/assets/1716810/d54d3714-c959-49f2-bb5a-de5aac5a9385" width=50% />
 
 * If you change the branch or you pull a new swift version consider running ``qmake`` from the QtC again, sometimes new files are not recognized otherwise.
 
