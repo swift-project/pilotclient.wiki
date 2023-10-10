@@ -18,7 +18,7 @@ Use the Relay Event pattern when a message must be sent between two or more dist
 
 ## Structure
 
-{{ :pattern.png?400 |}}
+![pattern](https://github.com/swift-project/pilotclient/assets/1716810/9bcc25ec-3983-4813-8f2a-837b3ee2855a)
 
 ## Participants
 
