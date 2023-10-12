@@ -33,7 +33,8 @@
   * Document everything that is public or protected.
     * Exception: it is not necessary to document a function that overrides a documented virtual function.
   * Use ``\cond``, ``\private``, or ``\internal`` for undocumented implementation details at namespace scope.
-  * Use ``\copydoc`` to avoid duplication.
+  * Use ``\copydoc`` and/or grouping to avoid duplication.
+  * Take note of [syntax peculiarities](./Knowledgebase-Programming:-Doxygen) when grouping.
 
 ### Tooling
 
