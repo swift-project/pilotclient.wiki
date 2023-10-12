@@ -21,6 +21,7 @@
         * [DBus](./Knowledgebase-Programming:-DBus)
         * [Directory structure](./Knowledgebase-Programming:-Directory-structure)
         * [DirectX and DirectInput](./Knowledgebase-Programming:-DirectX-and-DirectInput)
+        * [Doxygen](./Knowledgebase-Programming:-Doxygen)
         * [Qt Strings](./Knowledgebase-Programming:-Qt-Strings)
         * [swift JSON formats](./Knowledgebase-Programming:-swift-JSON-formats)
         * [C++ Trivial objects](./Knowledgebase-Programming:-Trivial-objects)
