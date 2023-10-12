@@ -27,9 +27,9 @@
 
 ### Documentation
 
-  * Use ``/!`` and ``/*!`` style Doxygen comments.
-  * Each header and source file has a ``/! \file`` directive.
-  * Document classes and non-member functions with ``/*!``. Document members with ``/!``.
+  * Use ``//!`` and ``/*!`` style Doxygen comments.
+  * Each header and source file has a ``//! \file`` directive.
+  * Document classes and non-member functions with ``/*!``. Document members with ``//!``.
   * Document everything that is public or protected.
     * Exception: it is not necessary to document a function that overrides a documented virtual function.
   * Use ``\cond``, ``\private``, or ``\internal`` for undocumented implementation details at namespace scope.
