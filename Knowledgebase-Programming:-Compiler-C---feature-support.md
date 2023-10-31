@@ -24,8 +24,8 @@
 | ''std::as_const''                     | ✔                                 | ✔                                 | ✔                    | ✔                                |
 | Traits ''_v'' alias variables         | ✔                                 | ✔                                 | ✔                    | ✔                                |
 
-| C++20  feature                        | VS 2019 16.11; cl.exe 19.29.30147 ^ VS 2022 17.0; cl.exe 19.30.30704 | Ubuntu 20.04 GCC 9.3 | Xcode 13.0; Apple clang 13.0 (LLVM 12) |
-|-|-|-|-|
+| C++20  feature                        | VS 2019 16.11; cl.exe 19.29.30147 | VS 2022 17.0; cl.exe 19.30.30704 | Ubuntu 20.04 GCC 9.3 | Xcode 13.0; Apple clang 13.0 (LLVM 12) |
+|-|-|-|-|-|
 | NTTP of class type                    | ✔                                 | ✔                                 | ✔                    |                                  |
 | Concepts                              | ½                                 | ✔                                 |                      | ½                                |
 | Modules                               | ✔                                 | ✔                                 |                      | ½                                |
