@@ -1,4 +1,4 @@
-| C++17  feature                      | VS 2022 17.0; cl.exe 19.30.30704 | Ubuntu 20.04 GCC 9.3 | Xcode 13.0; clang 13.0 (LLVM 12) |
+| C++17  feature                      | VS 2022 17.7; cl.exe 19.37.32825 | Ubuntu 20.04 GCC 9.3 | Xcode 13.2; clang 13.0 (LLVM 12) |
 |-|-|-|-|
 | Nested namespace definition         | ✔                                 | ✔                    | ✔                                |
 | Fold expressions                    | ✔                                 | ✔                    | ✔                                |
@@ -24,28 +24,28 @@
 | `std::as_const`                     | ✔                                 | ✔                    | ✔                                |
 | Traits `_v` alias variables         | ✔                                 | ✔                    | ✔                                |
 
-| C++20  feature                      | VS 2022 17.0; cl.exe 19.30.30704 | Ubuntu 20.04 GCC 9.3 | Xcode 13.0; Apple clang 13.0 (LLVM 12) |
+| C++20  feature                      | VS 2022 17.7; cl.exe 19.37.32825 | Ubuntu 20.04 GCC 9.3 | Xcode 13.2; clang 13.0 (LLVM 12) |
 |-|-|-|-|
-| NTTP of class type                  | ✔                                 | ✔                    |                                  |
+| NTTP of class type                  | ✔                                 | ✔                    | ½                                |
 | Concepts                            | ✔                                 |                      | ½                                |
 | Modules                             | ✔                                 |                      | ½                                |
 | Coroutines                          | ✔                                 |                      | ½                                |
-| `consteval`                         | ✔                                 |                      |                                  |
+| `consteval`                         | ✔                                 |                      | ½                                |
 | `constinit`                         | ✔                                 |                      | ✔                                |
 | `constexpr` containers              | ✔                                 |                      |                                  |
 | `constexpr` algorithms              | ✔                                 |                      | ✔                                |
-| `constexpr std::invoke`             | ✔                                 |                      |                                  |
+| `constexpr std::invoke`             | ✔                                 |                      | ✔                                |
 | Lambdas in unevaluated contexts     | ✔                                 | ✔                    |                                  |
 | Default-ctor stateless lambdas      | ✔                                 | ✔                    | ✔                                |
 | Pack expansion in init-capture      | ✔                                 | ✔                    | ✔                                |
-| `<=>`                               | ✔                                 | ✔                    |                                  |
+| `<=>`                               | ✔                                 | ✔                    | ✔                                |
 | `using enum`                        | ✔                                 |                      |                                  |
 | CTAD for aggregates                 | ✔                                 |                      |                                  |
 | More implicit move in `return`      | ✔                                 |                      |                                  |
 | Atomic `std::shared_ptr`            | ✔                                 |                      |                                  |
 | `std::remove_cvref`                 | ✔                                 | ✔                    | ✔                                |
 | `std::bind_front`                   | ✔                                 | ✔                    |                                  |
-| `std::erase`                        | ✔                                 | ½                    | ½                                |
+| `std::erase`                        | ✔                                 | ½                    | ✔                                |
 | `std::lerp`                         | ✔                                 | ✔                    | ✔                                |
 
 See also http://en.cppreference.com/w/cpp/compiler_support
