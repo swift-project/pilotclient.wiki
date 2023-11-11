@@ -1,3 +1,7 @@
+> :warning: **The information on this page is outdated and is provided merely for historical interest** :warning:
+
+***
+
 * Run make install once.
 * This installs xswiftbus with all its dependencies to ``dist/xswiftbus``, which can be copied into X-Plane.
 * From then onwards, copying of ``win.xpl`` is enough
