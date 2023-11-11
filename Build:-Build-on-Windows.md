@@ -1,3 +1,7 @@
+> :warning: **The information on this page is outdated and is provided merely for historical interest** :warning:
+
+***
+
 ## Download prerequisites
 
 - [Git](http://git-scm.com/download/win)
