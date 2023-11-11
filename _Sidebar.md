@@ -2,13 +2,13 @@
 * [Future of swift](./Future_of_swift)
 * [Style and Coding Standard](./Style-and-Coding-Standard)
 * Build
-    * [Build on Windows](./Build:-Build-on-Windows)
-    * [Build with clang on Windows](./Build:-Build-with-clang-on-Windows)
-    * [Build with Qt Creator](./Build:-Build-with-Qt-Creator)
-    * [Build and copy xswiftbus](./Build:-Build-and-copy-xswiftbus)
+    * ~~[Build on Windows](./Build:-Build-on-Windows)~~
+    * ~~[Build with clang on Windows](./Build:-Build-with-clang-on-Windows)~~
+    * ~~[Build with Qt Creator](./Build:-Build-with-Qt-Creator)~~
+    * ~~[Build and copy xswiftbus](./Build:-Build-and-copy-xswiftbus)~~
     * [Build DBus on Windows](./Build:-Build-DBus-on-Windows)
     * [Build DBus on MacOS](./Build:-DBus-on-MacOS)
-    * [Configuration](./Build:-Configuration)
+    * ~~[Configuration](./Build:-Configuration)~~
 * Knowledgebase
     * [External resources](./Knowledgebase:-External-Resources)
     * [Open Research Questions](./Knowledgebase:-Open-Research-Questions)
