@@ -1,3 +1,7 @@
+> :warning: **The information on this page is outdated and is provided merely for historical interest** :warning:
+
+***
+
 <note important>This should be considered experimental and could be broken by future updates of Qt, MSVC, Clang, or seemingly unrelated changes in our own code.</note>
 
 ## Preparation
