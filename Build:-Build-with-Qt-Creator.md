@@ -1,3 +1,7 @@
+> :warning: **The information on this page is outdated and is provided merely for historical interest** :warning:
+
+***
+
 It makes sense to disable QML as we do not use it, and otherwise the debugger always pops up).
 
 <img src="https://github.com/swift-project/pilotclient/assets/1716810/108b91c6-3195-41b6-a9b6-8a91f6893ef3" width=50%/>
