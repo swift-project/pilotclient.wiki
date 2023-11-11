@@ -1,3 +1,7 @@
+> :warning: **The information on this page is outdated and is provided merely for historical interest** :warning:
+
+***
+
 *swift* uses [qmake](http://doc.qt.io/qt-5/qmake-manual.html) as its build system. The build can be configured with JSON files, and the qmake files can interrogate the configuration with custom qmake functions. C++ code can interrogate its configuration using ``BlackConfig::CBuildConfig``.
 
 ## Vanilla build
