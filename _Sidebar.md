@@ -36,7 +36,7 @@
         * [Altitudes](./Knowledgebase-Simulation:-Altitudes)
         * [Elevation](./Knowledgebase-Simulation:-Elevation)
         * [Weather](./Knowledgebase-Simulation:-Weather)
-        * [XSwiftBus/SimConnect traffic analyzed](./Knowledgebase-Simulation:-Anaylzing-SimConnect-and-xswiftbus-traffic)
+        * [xswiftbus/SimConnect traffic analyzed](./Knowledgebase-Simulation:-Anaylzing-SimConnect-and-xswiftbus-traffic)
 * Architecture
     * [Caches](./Architecture:-Caches)
     * [Facade Classes (contexts)](./Architecture:-Facade-classes-(contexts))
