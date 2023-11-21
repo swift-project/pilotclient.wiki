@@ -5,7 +5,7 @@
 
 ![xswiftbussetting](https://github.com/swift-project/pilotclient/assets/1716810/81b102b2-42a4-4c03-873a-8e43aaaba2d4)
 
-* traffic not connected to network between XPlane/XSwiftBus
+* traffic not connected to network between XPlane/xswiftbus
 
 ![xswiftbustraffic1](https://github.com/swift-project/pilotclient/assets/1716810/a97c8964-7940-4316-876c-e51259292385)
 
