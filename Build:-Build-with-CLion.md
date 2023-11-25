@@ -3,7 +3,7 @@
 - [Git](http://git-scm.com/download/win)
 - [Qt5](https://www.qt.io/download-qt-installer)
 - [CLion](https://www.jetbrains.com/clion/)
-- Windows: A C++ compiler like the Microsoft Visual C++ compiler (included with [Visual Studio Community](https://www.visualstudio.com); be sure to select C++ during installation)
+- Windows: A C++ compiler like the Microsoft Visual C++ compiler (included with [Visual Studio Community](https://visualstudio.microsoft.com/); be sure to select C++ during installation)
 
 ## Clone the git repo
 
