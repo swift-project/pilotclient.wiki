@@ -30,4 +30,5 @@ You can change this path by passing it as an option to CMake or by setting this 
 * Copy the ``CMAKE_INSTALL_PREFIX/xswiftbus`` folder to your X-Plane plugin directory.
 
 ![xswiftbusbuild2](https://github.com/swift-project/pilotclient/assets/1716810/47861c58-2036-4c5d-bd2e-76c62cbf110d)
+
 Content of the xswiftbus folder
