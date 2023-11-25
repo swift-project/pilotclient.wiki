@@ -20,4 +20,6 @@ That's it! You now have a working CLion environment to build and execute the pro
 
 Different launch targets can be selected here:
 
+![clion_target_selection](https://github.com/swift-project/pilotclient/assets/1716810/5596544c-fa3a-418f-adeb-5a06cb32e581)
+
 For more information on CLion itself, see the [CLion manual](https://www.jetbrains.com/clion/learn/).
