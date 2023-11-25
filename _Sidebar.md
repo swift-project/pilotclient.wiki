@@ -1,7 +1,7 @@
 * [Home](./Home)
 * [Future of swift](./Future_of_swift)
 * [Style and Coding Standard](./Style-and-Coding-Standard)
-* [Build swift](./Build:-Build.md)
+* [Build swift](./Build:-Build)
     * [Build with Visual Studio](./Build:-Build-with-Visual-Studio)
     * [Build with Qt Creator](./Build:-Build-with-Qt-Creator)
     * [Build with CLion](./Build:-Build-with-CLion)
