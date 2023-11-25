@@ -1,11 +1,11 @@
 swift uses CMake as a buildfile generator and can be built on Windows, macOS and Linux.
 
-The following pages provide instructions on setting up a functional swift development environment for some IDEs.
+The following pages provide instructions on setting up a functional swift development environment.
 Of course, you can also use your preferred setup if it works with CMake projects.
 
-- [Setup development environment with Visual Studio](./Build:-Build-with-Visual-Studio) (Windows)
-- [Setup development environment with Qt Creator](./Build:-Build-with-Qt-Creator) (Windows, macOS, Linux)
-- [Setup development environment with CLion](./Build:-Build-with-CLion) (Windows, macOS, Linux)
+- [Set up development environment with Visual Studio](./Build:-Build-with-Visual-Studio) (Windows)
+- [Set up development environment with Qt Creator](./Build:-Build-with-Qt-Creator) (Windows, macOS, Linux)
+- [Set up development environment with CLion](./Build:-Build-with-CLion) (Windows, macOS, Linux)
 
 ## Configuring the build process
 
