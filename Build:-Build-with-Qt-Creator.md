@@ -1,18 +1,28 @@
-> :warning: **The information on this page is outdated and is provided merely for historical interest** :warning:
+## Download prerequisites
 
-***
+- [Git](http://git-scm.com/download/win)
+- [Qt5](https://www.qt.io/download-qt-installer) (be sure to select "Qt Creator" in the component selection of the installer)
+- C/C++ compiler:
+    - Windows: Microsoft Visual C++ compiler (included with [Visual Studio Community](https://www.visualstudio.com); be sure to select C++ during installation)
+    - macOS: Clang
+    - Linux: GCC or Clang
 
-It makes sense to disable QML as we do not use it, and otherwise the debugger always pops up).
+## Clone the git repo
 
-<img src="https://github.com/swift-project/pilotclient/assets/1716810/108b91c6-3195-41b6-a9b6-8a91f6893ef3" width=50%/>
+```sh
+git clone https://github.com/swift-project/pilotclient.git
+git submodule update --init
+```
 
-## Kits - example of a working kit
+## Build
+Open the ``CMakeLists.txt`` file located in the just cloned ``pilotclient`` folder with Qt Creator to load the project.
+Next, press ``Configure Project``.
+This triggers CMake and creates all build files according to your toolchain.
 
-<img src="https://github.com/swift-project/pilotclient/assets/1716810/1745254b-8155-48fa-9847-0a8519ca210a" width=50%/>
+That's it! You now have a working Qt Creator environment to build and execute the project.
 
-<img src="https://github.com/swift-project/pilotclient/assets/1716810/45a6be5a-bef6-4c92-a498-5ed30f911628" width=50%/>
+Different launch targets can be selected here:
 
-<img src="https://github.com/swift-project/pilotclient/assets/1716810/c15afc79-a2be-49fb-b46f-07d453c5f907)" width=50%/>
+<img src="https://github.com/swift-project/pilotclient/assets/1716810/d54d3714-c959-49f2-bb5a-de5aac5a9385" width=50% />
 
-<img src="https://github.com/swift-project/pilotclient/assets/1716810/8fed9252-c18b-4b18-b3a0-e822f71202ca" width=50%/>
-
+For more information on Qt Creator itself, see the [Qt Creator Manual](https://doc.qt.io/qtcreator/).
