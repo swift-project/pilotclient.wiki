@@ -7,7 +7,7 @@ The best way to know which code construct to use in a given situation is to unde
   * ``QString``
     *  ``QString`` is a class that owns a shared, dynamically-allocated UTF-16 string.
     * The sharing is detached (so the string data is copied) when any non-const operation is performed (copy-on-write). When constructing a ``QString`` from a string literal, the data is always copied.
-  *   ``QStringLiteral``
+  * ``QStringLiteral``
     * ``QStringLiteral`` is a macro that "returns" a ``QString``
     *  The internal shared data of the``QString`` is prepared at compile-time, not dynamically allocated, and not copied. If you have a string literal, and you need a ``QString``, then ``QStringLiteral`` is what you want. But you don't always need a ``QString``. In situations where you don't need a ``QString``, it is a waste of time to use ``QStringLiteral``.
   * ``QLatin1String``
@@ -27,7 +27,7 @@ The best way to know which code construct to use in a given situation is to unde
   * ``QLatin1Char``
     * ``QLatin1Char`` is a class that contains a single Latin-1 character.
 
-===== String consumers =====
+### String consumers
 
   * ``QString::arg``
     * ``arg`` is a member function of ``QString``,
