@@ -1,5 +1,5 @@
 * [Home](./Home)
-* [Future of swift](./Future_of_swift)
+* [Future of swift](./Future-of-swift)
 * [Style and Coding Standard](./Style-and-Coding-Standard)
 * [Build swift](./Build:-Build)
     * [Build with Visual Studio](./Build:-Build-with-Visual-Studio)
