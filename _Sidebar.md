@@ -1,4 +1,5 @@
 * [Home](./Home)
+* [API documentation](https://apidocs.swift-project.org/) (Doxygen generated)
 * [Future of swift](./Future-of-swift)
 * [Style and Coding Standard](./Style-and-Coding-Standard)
 * [Build swift](./Build:-Build)
