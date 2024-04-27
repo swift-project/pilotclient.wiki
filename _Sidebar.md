@@ -9,7 +9,7 @@
     * ~~[Build with clang on Windows](./Build:-Build-with-clang-on-Windows)~~
     * [Build DBus on Windows](./Build:-Build-DBus-on-Windows)
     * [Build DBus on MacOS](./Build:-DBus-on-MacOS)
-* [Run swift as a developer(./Run-swift-as-a-developer)
+* [Run swift as a developer](./Run-swift-as-a-developer)
 * Knowledgebase
     * [External resources](./Knowledgebase:-External-Resources)
     * [Open Research Questions](./Knowledgebase:-Open-Research-Questions)
