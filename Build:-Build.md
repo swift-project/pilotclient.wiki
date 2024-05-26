@@ -1,3 +1,5 @@
+:warning: Building swift is currently not possible. We are working on a solution :warning: 
+
 swift uses CMake as a buildfile generator and can be built on Windows, macOS and Linux.
 
 The following pages provide instructions on setting up a swift development environment.
