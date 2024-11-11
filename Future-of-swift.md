@@ -1,5 +1,5 @@
 ## Decompose blackmisc and blackcore into smaller, more cohesive libraries.
-* The new libraries would lose the vestigial "black" prefix which is a point of confusion for new contributors.
+* ~The new libraries would lose the vestigial "black" prefix which is a point of confusion for new contributors.~ => done
 * By being smaller and more cohesive, they can be truly reusable and not tightly coupled to one specific pilot client.
   * For example, another project can use our FSD and AFV implementations without being forced to include DBus and other irrelevant stuff.
   * By this we try to ensure that our code has more longevity, attract collaborators, and create maximum value for the community.
