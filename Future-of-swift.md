@@ -18,7 +18,7 @@
     * Example of demotion: [ecac4bcb](https://github.com/swift-project/pilotclient/commit/ecac4bcb)
 
 ## Integrate propertyindex methods of value classes into the metaclass system.
-  * The metaclass system (formerly the tuple system) can be used to rationalize a lot of propertyindex-related methods, but this is a lot of work.
+  * The metaclass system can be used to rationalize a lot of propertyindex-related methods, but this is a lot of work.
   * This is made possible with C++17 support (especially ``constexpr`` lambda functions).
   * See also https://github.com/swift-project/pilotclient/issues/27
 
