@@ -6,7 +6,6 @@
     * [Build with Visual Studio](./Build:-Build-with-Visual-Studio)
     * [Build with Qt Creator](./Build:-Build-with-Qt-Creator)
     * [Build with CLion](./Build:-Build-with-CLion)
-    * ~~[Build with clang on Windows](./Build:-Build-with-clang-on-Windows)~~
     * [Build DBus on Windows](./Build:-Build-DBus-on-Windows)
     * [Build DBus on MacOS](./Build:-DBus-on-MacOS)
 * [Run swift as a developer](./Run-swift-as-a-developer)
@@ -17,7 +16,6 @@
         * [Altitude](./Knowledgebase-Aviation:-Altitude)
         * [Aircraft classification](./Knowledgebase-Aviation:-Aircraft-Classification)
     * Programming
-        * [Compiler's C++ feature support](./Knowledgebase-Programming:-Compiler-C++-feature-support)
         * [Crashpad](./Knowledgebase-Programming:-Crashpad)
         * [DBus](./Knowledgebase-Programming:-DBus)
         * [Directory structure](./Knowledgebase-Programming:-Directory-structure)
@@ -26,7 +24,6 @@
         * [Qt Strings](./Knowledgebase-Programming:-Qt-Strings)
         * [swift JSON formats](./Knowledgebase-Programming:-swift-JSON-formats)
         * [C++ Trivial objects](./Knowledgebase-Programming:-Trivial-objects)
-        * [Clang implicit copy constructor warning](./Knowledgebase-Programming:-Clang-implicit-copy-constructor-warning)
         * [Draft Protocol Spec: Aircraft Parts Configuration](./Knowledgebase-Programming:-Draft-Protocol-Spec:-Aircraft-Parts-Configuration-Packets)
     * Simulation
         * [Aircraft position data](./Knowledgebase-Simulation:-Aircraft_position_data)
