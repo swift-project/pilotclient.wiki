@@ -2,6 +2,7 @@
 * [API documentation](https://apidocs.swift-project.org/) (Doxygen generated)
 * [Future of swift](./Future-of-swift)
 * [Style and Coding Standard](./Style-and-Coding-Standard)
+* [Checklist Bump version number](./Bump-Version-Number)
 * [Build swift](./Build:-Build)
     * [Build with Visual Studio](./Build:-Build-with-Visual-Studio)
     * [Build with Qt Creator](./Build:-Build-with-Qt-Creator)
