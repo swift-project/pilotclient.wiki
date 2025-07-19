@@ -40,6 +40,7 @@ The following configuration options are available (only options relevant for dev
 - ``SWIFT_BUILD_SAMPLES``: Should samples be built? ``ON`` or ``OFF``
 - ``SWIFT_BUILD_DOCUMENTATION``: Should documentation be built? ``ON`` or ``OFF``
 - ``SWIFT_VATSIM_SUPPORT``: Build with VATSIM support. Requires that ``VATSIM_AUTH_PATH`` is set.
+- ``SWIFT_DEV_X_PLANE_PLUGINS_DIR``: X-Plane plugin directory that is used by the ``copy_xswiftbus`` target to automatically copy xswiftbus to X-Plane. Should point to the X-Plane directory, e.g. ``../X-Plane 11/Resources/plugins``
 
 ### Plugins
 - ``SWIFT_BUILD_P3D_PLUGIN``: Should the P3D plugin be built? ``ON`` or ``OFF``. Only available on Windows. This option is currently not available for the public.
