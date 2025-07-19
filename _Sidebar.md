@@ -7,8 +7,7 @@
     * [Build with Visual Studio](./Build:-Build-with-Visual-Studio)
     * [Build with Qt Creator](./Build:-Build-with-Qt-Creator)
     * [Build with CLion](./Build:-Build-with-CLion)
-    * [Build DBus on Windows](./Build:-Build-DBus-on-Windows)
-    * [Build DBus on MacOS](./Build:-DBus-on-MacOS)
+    * [Build Configuration](./Build:-Configure)
 * [Run swift as a developer](./Run-swift-as-a-developer)
 * Knowledgebase
     * [External resources](./Knowledgebase:-External-Resources)
