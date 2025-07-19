@@ -2,7 +2,7 @@
 
 - [Git](http://git-scm.com/download/win)
 - [Visual Studio Community 2019 or 2022](https://visualstudio.microsoft.com/) (be sure to select C++ and CMake during installation)
-- [Qt5](https://www.qt.io/download-qt-installer)
+- [Qt 6](https://www.qt.io/download-qt-installer)
 
 ## Clone the git repo
 
