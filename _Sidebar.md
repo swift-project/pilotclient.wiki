@@ -5,7 +5,6 @@
 * [Release Checklist](./Release-Checklist)
 * [Build swift](./Build:-Build)
     * [Build with Visual Studio](./Build:-Build-with-Visual-Studio)
-    * [Build with Qt Creator](./Build:-Build-with-Qt-Creator)
     * [Build with CLion](./Build:-Build-with-CLion)
     * [Build Configuration](./Build:-Configure)
 * [Run swift as a developer](./Run-swift-as-a-developer)
