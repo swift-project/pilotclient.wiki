@@ -1,8 +1,9 @@
 ## Download prerequisites
 
 - [Git](http://git-scm.com/download/win)
-- [Qt5](https://www.qt.io/download-qt-installer)
+- [Qt 6](https://www.qt.io/download-qt-installer)
 - [CLion](https://www.jetbrains.com/clion/)
+- Python
 - Windows: A C++ compiler like the Microsoft Visual C++ compiler (included with [Visual Studio Community](https://visualstudio.microsoft.com/); be sure to select C++ during installation)
 
 ## Clone the git repo
@@ -12,11 +13,25 @@ git clone https://github.com/swift-project/pilotclient.git
 git submodule update --init
 ```
 
+## Install required third-party dependencies
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate # on Linux und macOS
+.venv\Scripts\activate.bat # on Windows 
+pip install conan
+conan install . --output-folder=build_conan --build=missing --deployer=full_deploy
+```
+
 ## Build
 Open the ``pilotclient`` folder in CLion to load the project.
-This automatically triggers CMake and creates all build files according to your toolchain.
-
 That's it! You now have a working CLion environment to build and execute the project.
+
+swift uses [CMake presets](https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html) to configure CMake.
+By default, the ``dev-debug`` profile will be loaded.
+While this profile contains the required config for most of swift's components, some features, like the X-Plane and Microsoft simulator plugins are disabled.
+For more information on how to extend the default profile to enable more features, see [this page](./Build:-Configure).
+
 
 Different launch targets can be selected here:
 
