@@ -1,6 +1,8 @@
 ## Prepare a release
 
-- [ ] Add link to system requirements to release. Specifically highlight the need to check these on Linux.
+- [ ] Add changelog to release description.
+- [ ] Add link to system requirements to the release description. Specifically highlight the need to check these on Linux.
+
 
 ## Bump version number
 
