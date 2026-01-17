@@ -1,4 +1,5 @@
 * [Home](./Home)
+* [Information for Third Party Developers](./Third-party-developers)
 * [API documentation](https://apidocs.swift-project.org/) (Doxygen generated)
 * [Future of swift](./Future-of-swift)
 * [Style and Coding Standard](./Style-and-Coding-Standard)
@@ -8,7 +9,6 @@
     * [Build with CLion](./Build:-Build-with-CLion)
     * [Build Configuration](./Build:-Configure)
 * [Run swift as a developer](./Run-swift-as-a-developer)
-* [Information for Third Party Developers](./Third-party-developers)
 * Knowledgebase
     * [External resources](./Knowledgebase:-External-Resources)
     * [Open Research Questions](./Knowledgebase:-Open-Research-Questions)
