@@ -9,6 +9,7 @@
     * [Build with CLion](./Build:-Build-with-CLion)
     * [Build Configuration](./Build:-Configure)
 * [Run swift as a developer](./Run-swift-as-a-developer)
+* [Third-Party Dependency Management](./third-party-dependency-management)
 * Knowledgebase
     * [External resources](./Knowledgebase:-External-Resources)
     * [Open Research Questions](./Knowledgebase:-Open-Research-Questions)
