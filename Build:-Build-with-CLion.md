@@ -5,6 +5,7 @@
 - [CLion](https://www.jetbrains.com/clion/)
 - Python
 - Windows: A C++ compiler like the Microsoft Visual C++ compiler (included with [Visual Studio Community](https://visualstudio.microsoft.com/); be sure to select C++ during installation)
+- CMake >= 3.26
 
 ## Clone the git repo
 
