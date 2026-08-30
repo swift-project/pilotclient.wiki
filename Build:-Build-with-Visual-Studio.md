@@ -3,6 +3,7 @@
 - [Git](http://git-scm.com/download/win)
 - [Visual Studio Community 2019 or 2022](https://visualstudio.microsoft.com/) (be sure to select C++ and CMake during installation)
 - [Qt 6](https://www.qt.io/download-qt-installer)
+    - Ideally install the exact Qt version currently used for swift, e.g. via the Qt Online Installer or ``aqtinstall``. See the README for the currently used version.
 
 ## Clone the git repo
 
