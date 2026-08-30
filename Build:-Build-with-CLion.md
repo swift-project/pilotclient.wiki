@@ -1,7 +1,8 @@
 ## Download prerequisites
 
 - [Git](http://git-scm.com/download/win)
-- [Qt 6](https://www.qt.io/download-qt-installer)
+- [Qt](https://www.qt.io/download-qt-installer)
+    - Ideally install the exact Qt version currently used for swift, e.g. via the Qt Online Installer or ``aqtinstall``. See the README for the currently used version.
 - [CLion](https://www.jetbrains.com/clion/)
 - Python
 - Windows: A C++ compiler like the Microsoft Visual C++ compiler (included with [Visual Studio Community](https://visualstudio.microsoft.com/); be sure to select C++ during installation)
